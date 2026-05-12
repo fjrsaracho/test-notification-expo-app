@@ -1,0 +1,28 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="expo.modules.notificationlistener" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+6
+7    <application>
+7-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:2:5-12:19
+8        <service
+8-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:3:9-11:19
+9            android:name="expo.modules.notificationlistener.AppNotificationListenerService"
+9-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:4:13-92
+10            android:exported="true"
+10-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:5:13-36
+11            android:label="Notification Listener"
+11-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:6:13-50
+12            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+12-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:7:13-87
+13            <intent-filter>
+13-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:8:13-10:29
+14                <action android:name="android.service.notification.NotificationListenerService" />
+14-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:9:17-99
+14-->/Users/waligno/dev/fjrsaracho/test-notification-expo-app/modules/notification-listener/android/src/main/AndroidManifest.xml:9:25-96
+15            </intent-filter>
+16        </service>
+17    </application>
+18
+19</manifest>

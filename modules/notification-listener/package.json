@@ -1,0 +1,6 @@
+{
+  "name": "notification-listener",
+  "version": "1.0.0",
+  "description": "Local Expo module for Android system notification listening",
+  "main": "./index.ts"
+}
